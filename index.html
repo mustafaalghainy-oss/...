@@ -67,25 +67,16 @@ button:disabled{opacity:.45;cursor:not-allowed;transform:none}
   <div class="tree">🍂 🌳 🍁</div>
   <h1>إلى مودي ♡</h1>
   <p class="subtitle">في هدوء الخريف، فيه كلام حبيت أقولهولك...</p>
-  <div id="page1">
-   <div class="message">وهترجع أحسن من الأول أوعدك، وهتتحل كل مشاكلك، وإن شاء الله ترفع راس أمك.
+  <div id="message">
+   <div class="message">بص مش عارفة أقول إيه ولا كلامي مترتب، بس حبيت أعملك هدية صغيرة تعبر ولو بجزء بسيط عن حبي ليك، مع إن مفيش حاجة في الدنيا ممكن توصفه.
 
-وأنا كده كده فخورة إنك بتحاول دايمًا رغم الظروف.
+حبيت أكتبلك المسدج دي يمكن تهوّن عليك شوية، مع إن نفسي أقدر أحلّلك كل مشاكلك وأخفف عنك أي حاجة بتضايقك.
 
-ممكن كلامي يكون بسيط ومش أفضل حاجة، وتكون الهدية بالنسبالك بسيطة...</div>
-   <div class="page-label">الصفحة الأولى · ١ / ٢</div>
-  </div>
-  <div id="page2" class="hidden">
-   <div class="message">بس بنسبالي دي مشاعري وكل إحساسي ليك، وبحاول أعبرلك عنها على قد ما أقدر.
+انت أكيد عارف إنك أول شخص أرتبط بيه وأول شخص أحِبه وأعيش معاه كل المشاعر دي، وعشان كده حبيت تكون أول ولد أعمله الهدية دي وتكون أول واحد أشاركه حاجة زي كده.
 
-لأنك أنت يا مودي مش أي حد، أنت مهم ومميز عندي، والهدية دي بنسبالي مميزة ومهمة لشخص زيك.
+بحبك أوي ودايمًا فخورة بيك وبكل حاجة بتعملها، وربنا يوفقك ويحققلك كل اللي نفسك فيه.
 
-بحبك وهفضل أحبك، وأتمنى تحاول دايمًا عشانك وعشان مامتك وعشاني ❣️</div>
-   <div class="page-label">الصفحة الثانية · ٢ / ٢</div>
-  </div>
-  <div class="nav" style="margin-top:18px">
-   <button class="secondary hidden" id="prev">الصفحة السابقة</button>
-   <button id="next">كمّل القراءة</button>
+وأتمنى متختفيش زي ما قولت، لأن وجودك فارق معايا، وصدقني غيابك مش هيكون حاجة سهلة عليا.</div>
   </div>
   <div class="music-card">
    <h2>أغنية ليك يا مودي 🎶</h2>
@@ -121,15 +112,6 @@ function unlock(){
 }
 document.getElementById('unlock').addEventListener('click',unlock);
 document.getElementById('password').addEventListener('keydown',e=>{if(e.key==='Enter')unlock();});
-let page=1;
-function showPage(n){
- page=n;document.getElementById('page1').classList.toggle('hidden',n!==1);
- document.getElementById('page2').classList.toggle('hidden',n!==2);
- document.getElementById('prev').classList.toggle('hidden',n===1);
- document.getElementById('next').textContent=n===1?'كمّل القراءة':'ارجع للبداية';
-}
-document.getElementById('next').addEventListener('click',()=>showPage(page===1?2:1));
-document.getElementById('prev').addEventListener('click',()=>showPage(1));
 document.getElementById('playSong').addEventListener('click',()=>{
  if(!songPlayer || !songPlayer.playVideo)return;
  if(bgPlayer && bgPlayer.pauseVideo)bgPlayer.pauseVideo();
